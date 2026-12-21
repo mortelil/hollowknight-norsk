@@ -8,6 +8,8 @@ Pakk ut installatøren, åpne **Spill-pa-norsk**, velg spillmappa og trykk **Ins
 
 For Windows-utgaven **1.5.12620**, også gjennom Proton på Linux og SteamOS. [Installasjon og manuell pakke](installer/BRUK.md) · [Bygging](installer/README.md) · [Meld en feil](https://github.com/mortelil/hollowknight-norsk/issues)
 
+**Linux/SteamOS:** Oversettelsen støtter foreløpig kun Windows-utgaven via Proton. Spillets native Linux-utgave støttes ikke.
+
 ## Takk til
 
 [Team Cherry](https://www.teamcherry.com.au/) for Hollow Knight, [Hollow Knight Modding API](https://github.com/hk-modding/api), [SFGrenade](https://github.com/SFGrenade) for [LanguageSupport](https://github.com/SFGrenade/LanguageSupport) og [SFCore](https://github.com/SFGrenade/SFCore), og bidragsyterne til [WavLib](https://github.com/SFGrenade/WavLib). Vi bruker [vår egen LanguageSupport-fork](https://github.com/mortelil/LanguageSupport) med støtte for 1.5.12620 og eldre språkpakker.
