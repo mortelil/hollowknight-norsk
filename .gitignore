@@ -1,0 +1,14 @@
+local/
+.venv/
+__pycache__/
+*.pyc
+dist/
+
+silksong/
+
+plugin/build/
+installer/bundle/
+installer/inputs/
+installer/build/
+installer/native/
+installer/*.spec

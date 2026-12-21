@@ -1,0 +1,236 @@
+{
+  "steam_build": "22529139",
+  "game_version": "1.5.12620",
+  "api_version": 78,
+  "game_checks": {
+    "hollow_knight.exe": "7961bba7243ce322163ad6b0ddfd6ef701413020b92ad0d98502526a396171b0",
+    "UnityPlayer.dll": "8f2d601f8d3c7f4d29d80ba786c0be873102bb7e6041eb03964a90b99724d90b",
+    "hollow_knight_Data/Managed/Assembly-CSharp.dll": [
+      "e9048ef6a633970f735e01ec166d3959f610eaea7a88d827d48d67b1e5fb87bd",
+      "635f88f09ea9e9eb509e902d5362ee49bed4b4584191f1adc357f42f2ad402f0"
+    ],
+    "hollow_knight_Data/Managed/TeamCherry.Localization.dll": [
+      "8d932b8ce77668bc59cfa651f1c8634b825300fa4e7dd2b7b23c81b71257ef18",
+      "7f8060f0cf8fc52f97c527d246b6ce200fa9e70724dc8f5442417cb00b29b202"
+    ]
+  },
+  "downloads": {
+    "modding-api": {
+      "url": "https://github.com/hk-modding/api/releases/download/1.5.12620-78/moddingapi.v78.windows.zip",
+      "sha256": "2215288bdff23f2cd5df4df1af81da09238c67bef4318ea61bc132523d19b4f0",
+      "max_bytes": 10430096
+    },
+    "sfcore": {
+      "url": "https://github.com/SFGrenade/SFCore/releases/download/v1.5.16.2/SFCore.zip",
+      "sha256": "f2b90438437ac3ee17dec4c4359abaf662c25b34db1439f92826dd11575586b2",
+      "max_bytes": 1000000
+    },
+    "wavlib": {
+      "url": "https://github.com/SFGrenade/WavLib/releases/download/v1.1.9/WavLib.zip",
+      "sha256": "a06b433f7b8d8dae61f4b4205f1a414a5a12ba35866174b27885e7d0ae27f31f",
+      "max_bytes": 1000000
+    }
+  },
+  "files": {
+    "hollow_knight_Data/Managed/Assembly-CSharp.dll": {
+      "sha256": "635f88f09ea9e9eb509e902d5362ee49bed4b4584191f1adc357f42f2ad402f0",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "Assembly-CSharp.dll"
+      },
+      "replace_hashes": [
+        "e9048ef6a633970f735e01ec166d3959f610eaea7a88d827d48d67b1e5fb87bd"
+      ],
+      "backup": ".spill-pa-norsk/backups/hollowknight/hollow_knight_Data/Managed/Assembly-CSharp.dll"
+    },
+    "hollow_knight_Data/Managed/MMHOOK_Assembly-CSharp.dll": {
+      "sha256": "8078e605990695b4f8b0a4caa4b5d3d011f92c195fa1d1c89dfb645003afa1d1",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_Assembly-CSharp.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MMHOOK_PlayMaker.dll": {
+      "sha256": "bf1b800b9741fdbdaecb902054c363eb5ba15f96d8320cb1baae5cc27d0a2374",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_PlayMaker.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MMHOOK_TeamCherry.BuildBot.dll": {
+      "sha256": "68ef4cf84a94eefc2d8211c1bed68cb6245e325783c94433032b10ce57b79ef6",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_TeamCherry.BuildBot.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MMHOOK_TeamCherry.Cinematics.dll": {
+      "sha256": "3561683349f5acb993506175bd07ea8771302b57e70a0b9e21aeb1bbdf105754",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_TeamCherry.Cinematics.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MMHOOK_TeamCherry.Localization.dll": {
+      "sha256": "7aa420177174577e65addc98706c5c3750f815f5063a5fe2063905ca44e83f14",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_TeamCherry.Localization.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MMHOOK_TeamCherry.NestedFadeGroup.dll": {
+      "sha256": "108772d271eb27b43879593a0876e1c16ac55f1d60a6fb541a0e8c1a6cbf9e04",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_TeamCherry.NestedFadeGroup.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MMHOOK_TeamCherry.SharedUtils.dll": {
+      "sha256": "c1e694f7d2d8018cfa89703a701b330d98db03b7efbb0e5f2ff6322e33b39e28",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_TeamCherry.SharedUtils.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MMHOOK_TeamCherry.TK2D.dll": {
+      "sha256": "73ef3257da8074d2ae1ecdbc738662dda4d27875b48b98cc3b62c1c1f15bf62b",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MMHOOK_TeamCherry.TK2D.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/Mono.Cecil.Mdb.dll": {
+      "sha256": "570a437dea0271d1d5c8b7d6a408b0b2635bdb0e8b8d5051878f3e7fca087f89",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "Mono.Cecil.Mdb.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/Mono.Cecil.Pdb.dll": {
+      "sha256": "50a1a1a79dc86fcfb8b51249b5325a10dd93d193c52999cf6775d25030a4e606",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "Mono.Cecil.Pdb.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/Mono.Cecil.Rocks.dll": {
+      "sha256": "842e09959084eda733aab1a5354d7af79e29594f4d8b91c8792103e5c755ed9b",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "Mono.Cecil.Rocks.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/Mono.Cecil.dll": {
+      "sha256": "c41bdb9ffd3c5f6e17d2382c1012d73703e035e3f1100245fdd4e08c8dc6eb5b",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "Mono.Cecil.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MonoMod.Backports.dll": {
+      "sha256": "6db3486eb3bfc458c770d61a1391569000cd871dcc7160fb3da2cbfe8d98601a",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MonoMod.Backports.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MonoMod.Core.dll": {
+      "sha256": "b168dc0647c74269768f5f71ec18113f15fcbcde7ad10274378074c2829894b5",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MonoMod.Core.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MonoMod.ILHelpers.dll": {
+      "sha256": "20df341949b81662e09787e42b66ac3fea601d4cf4b717294f2d72a80860e4ec",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MonoMod.ILHelpers.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MonoMod.RuntimeDetour.dll": {
+      "sha256": "441f71984cc66cf9522cdc747d84da3a433b486dca813be0db2810625bb53a91",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MonoMod.RuntimeDetour.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/MonoMod.Utils.dll": {
+      "sha256": "2f4be8cf5d99004d03f5ec7bebb9db2b54a2067cd5d151347c83269b7b2d2714",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "MonoMod.Utils.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/System.ValueTuple.dll": {
+      "sha256": "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "System.ValueTuple.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/TeamCherry.Localization.dll": {
+      "sha256": "7f8060f0cf8fc52f97c527d246b6ce200fa9e70724dc8f5442417cb00b29b202",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "TeamCherry.Localization.dll"
+      },
+      "replace_hashes": [
+        "8d932b8ce77668bc59cfa651f1c8634b825300fa4e7dd2b7b23c81b71257ef18"
+      ],
+      "backup": ".spill-pa-norsk/backups/hollowknight/hollow_knight_Data/Managed/TeamCherry.Localization.dll"
+    },
+    "hollow_knight_Data/Managed/unityscenerepacker.dll": {
+      "sha256": "12d8eb22befe001f8a92e1df05af5db25efa9b4d95345e8e12615feba4a6b004",
+      "kind": "loader",
+      "download": {
+        "archive": "modding-api",
+        "member": "unityscenerepacker.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/Mods/SFCore/SFCore.dll": {
+      "sha256": "a6c27d0beed27030f58ad9f99b13aad9657f5c915fce4f8c2242d81fb36374f5",
+      "kind": "dependency",
+      "download": {
+        "archive": "sfcore",
+        "member": "SFCore.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/Mods/SFCore/WavLib.dll": {
+      "sha256": "9e547b7d9af7700cd0a648fc42936d7971d23ae8f44700c1ed9e11a903ca5457",
+      "kind": "dependency",
+      "download": {
+        "archive": "sfcore",
+        "member": "WavLib.dll"
+      }
+    },
+    "hollow_knight_Data/Managed/Mods/WavLib/WavLib.dll": {
+      "sha256": "dfea8e67b3a49f1cf96d9cfccf4161a6d97708be205ae06b7bbf4b4dbd1c14dc",
+      "kind": "dependency",
+      "download": {
+        "archive": "wavlib",
+        "member": "WavLib.dll"
+      }
+    }
+  }
+}

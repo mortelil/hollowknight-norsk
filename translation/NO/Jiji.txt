@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<entries>
+  <entry name="NO_EGGS_REPEAT">Maten jeg liker ... den er myk og rund og sprekker herlig i munnen. Duften den avgir ... bare tanken gjør meg oppglødd. Det er virkelig det mest utsøkte i hele verden.</entry>
+  <entry name="GREET">Ah, hei igjen. Hvordan har du hatt det? Kommer du til meg på grunn av det du angrer på? La meg skue inn i deg ...</entry>
+  <entry name="MEET1">Velkommen, lille inntrenger. Jeg har sovet tungt her inne en stund ... En stund?&lt;page&gt;Ah. Ja. Ja. Nå har du altså vekket meg. Det gjør vel ingenting. Kanskje kan jeg til og med hjelpe deg.</entry>
+  <entry name="RITUAL_BEGIN">Mmmm ... Jeg kommer til å nyte denne munnfullen stort. Nå skal vi, som lovet, begynne ritualet.</entry>
+  <entry name="WATERWAYS">Ja, jeg ser angeren du har etterlatt. En mørk flekk omgitt av rør og rennende vann. Den lar seg likevel ikke vaske bort ...</entry>
+  <entry name="SHADE_OFFER">Jeg kan gi deg angeren tilbake, om du deler den utsøkte maten din med meg.</entry>
+  <entry name="RITUAL_REPEAT">Far vel. Jeg skal tenke på deg mens jeg nyter måltidet mitt.</entry>
+  <entry name="SHAMAN_TEMPLE">Ja, jeg ser angeren du har etterlatt. En mørk flekk i en forfedrehaug ... et sted for underlig gudsdyrkelse.</entry>
+  <entry name="CLIFFS">Ja, jeg ser angeren du har etterlatt. En mørk flekk høyt over oss, omgitt av hylende vinder.</entry>
+  <entry name="MEET2">Jeg er Jiji, og har du funnet veien til kammeret mitt, må du trenge min hjelp.&lt;page&gt;Ser du, iblant etterlater vi angeren vår ute i verden, som svarte flekker.&lt;page&gt;Tar vi ikke hånd om denne angeren, begynner håpet å renne ut av oss.&lt;page&gt;Har du noe du angrer på, lille venn? La meg skue inn i deg et øyeblikk ...</entry>
+  <entry name="DREAM">Hvor lenge jeg må ha sovet. Dette landet er så mye mørkere nå, så fullt av angerens flekker.&lt;page&gt;Selv luften er dunklere. Om jeg sovner igjen, vil mørket snike seg inn hit og sluke meg hel?</entry>
+  <entry name="ABYSS">Ja, jeg ser angeren du har etterlatt. Bare svakt, riktignok ... en svart flekk dypt under verden, omgitt av mørke. Nesten en del av det ...</entry>
+  <entry name="CROSSROADS">Ja, jeg ser angeren du har etterlatt. En mørk flekk like under oss, fortapt blant rikets snirklete veier og ferdselsårer.</entry>
+  <entry name="SHADE_OFFER_INTRO">Som en tjeneste kan jeg gi deg angeren tilbake, så du kan ta hånd om den. Det ønsker du vel?&lt;page&gt;Ah, men jeg er svært sulten. Kanskje du vil avse litt av maten din? Sover man så lenge som jeg har gjort, bygger man opp en anselig appetitt.</entry>
+  <entry name="HIVE">Ja, jeg ser angeren du har etterlatt. En mørk flekk omgitt av gyllent lys, i en bikube langt herfra.</entry>
+  <entry name="DECLINE">Å? Vel, om du ikke ønsker å forsone deg med angeren din, kan jeg ikke hjelpe deg.</entry>
+  <entry name="RITUAL_COMPLETED">Ah, du synes å ha funnet fred med angeren din på en helt ny og, tør jeg si, brutal måte. For en fryd å se. Far vel så lenge. Jeg skal tenke på deg mens jeg nyter måltidet mitt.</entry>
+  <entry name="WASTES">Ja, jeg ser angeren du har etterlatt. En mørk flekk mellom underlige sopper og boblende sjøer.</entry>
+  <entry name="NOSHADE">Ah, du ser ikke ut til å ha noe igjen du angrer på. Så heldig du er. Du trenger ikke tjenestene til en som meg.</entry>
+  <entry name="CITY">Ja, jeg ser angeren du har etterlatt. En mørk flekk i hjertet av rikets hovedstad. Regnet kan ikke vaske den bort.</entry>
+  <entry name="SHADE_CHARM">Ooohhhh. Mine herrer ville vært imponert ...&lt;page&gt;Det er sjelden noen forsoner seg så fullstendig med angeren sin, men du synes å ha klart det.&lt;page&gt;Gjennom hvilket mørke må man ikke vasse for å utrette slikt?</entry>
+  <entry name="QUEENS_STATION">Ja, jeg ser angeren du har etterlatt. En mørk flekk som sitter alene på Dronningens stasjon.</entry>
+  <entry name="MINES">Ja, jeg ser angeren du har etterlatt. En mørk flekk nesten skjult av gløden fra skinnende krystaller rundt den.</entry>
+  <entry name="KINGS_PASS">Ja, jeg ser angeren du har etterlatt. En mørk flekk like i nærheten, ved inngangen til dette riket.</entry>
+  <entry name="COLOSSEUM">Ja, jeg ser angeren du har etterlatt. En mørk flekk omgitt av krigere og dårer.</entry>
+  <entry name="NOSHADE_REPEAT">Du synes å være fri for anger. Du trenger ikke tjenestene til en som meg. Far vel.</entry>
+  <entry name="NO_EGGS">Men du har jo ingen mat med deg. I det minste ingenting som interesserer meg. Jeg kan ikke utføre ritualet på tom mage, så kom tilbake når du har funnet noe virkelig godt ... noe nærende.</entry>
+  <entry name="LOST_SHADE">Ja, jeg ser angeren du har etterlatt. En svart flekk skjult i mørket under oss.</entry>
+  <entry name="DEEPNEST">Ja, jeg ser angeren du har etterlatt. En mørk flekk, knapt synlig i tunnelene til et rede dypt under dette riket.</entry>
+  <entry name="GREEN_PATH">Ja, jeg ser angeren du har etterlatt. En mørk flekk i et frodig, grønt land.</entry>
+  <entry name="OUTSKIRTS">Ja, jeg ser angeren du har etterlatt. En mørk flekk langt borte, helt ved verdens rand.</entry>
+  <entry name="RESTING_GROUNDS">Ja, jeg ser angeren du har etterlatt. En mørk flekk på et hellig hvilested.</entry>
+  <entry name="FOG_CANYON">Ja, jeg ser angeren du har etterlatt. En mørk flekk fortapt i tåken i et fremmed land.</entry>
+  <entry name="ROYAL_GARDENS">Ja, jeg ser angeren du har etterlatt. En mørk flekk som skjemmer en hages skjønnhet.</entry>
+</entries>

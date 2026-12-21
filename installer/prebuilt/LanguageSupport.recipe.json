@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "target": {
+    "repository": "https://github.com/mortelil/LanguageSupport",
+    "commit": "8a623895037a1cf782cb840c8e31b0192a3873cf",
+    "game_version": "1.5.12620",
+    "api_version": 78,
+    "sha256": "d6427d7ed4a6a5bb9c3c4055dd303f94495905e3499feaae97477d4dded2ef58",
+    "size": 64998912,
+    "resource": {
+      "name": "LanguageSupport.Resources.58k_characters_fixed_compressed",
+      "offset": 15424,
+      "length": 64980652,
+      "sha256": "866547f87594a206641b1ef1fea461599e0fb8ded95b528ea9380305fca3b940"
+    }
+  },
+  "template": {
+    "file": "LanguageSupport.template.dll.gz",
+    "sha256": "14dd58f6cfac88aae0e4f3395d827aac5cfca3ae16e19084ec4b8ab48ef881cb",
+    "expanded_sha256": "f4af361cb68c46363e5fa101c9eb85039ba9591ae0bfba957dc6de25da2527f5",
+    "expanded_size": 64998912
+  },
+  "source": {
+    "url": "https://github.com/SFGrenade/LanguageSupport/releases/download/v1.5.1.6/LanguageSupport.zip",
+    "sha256": "96130f5639ed953c495dfba4d6d3fe56049427a973be9b74988b119c802a5940",
+    "member": "LanguageSupport.dll",
+    "dll_sha256": "5f6781f877b3dbfb6ce64d9d2512a1d116cc211a4f404160c74245b86b4516cf",
+    "resource": {
+      "name": "LanguageSupport.Resources.58k_characters_fixed_compressed",
+      "offset": 12448,
+      "length": 46640145,
+      "sha256": "4a87d7603c6fcd95bb418bd3ea04cd56ec1e74c52fe3223ee02cf6d247c6914c"
+    }
+  },
+  "transform": {
+    "name": "unity-font-namespace",
+    "unitypy": "1.25.4",
+    "from": "TMPro",
+    "to": "TMProOld",
+    "packer": "lz4",
+    "lz4": "4.4.5",
+    "lz4_library": "1.9.4"
+  }
+}

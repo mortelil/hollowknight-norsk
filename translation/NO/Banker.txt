@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<entries>
+  <entry name="BANKER_CANCEL">Har du ombestemt deg? Kom gjerne tilbake når som helst.</entry>
+  <entry name="BANKER_FAREWELL">Far vel da. Vær forsiktig.</entry>
+  <entry name="BANKER_DREAM_SPA">...Åh nei ... La meg være, lille uhyggelige skapning ...</entry>
+  <entry name="BANKER_DEPOSIT">Godt gjort, vennen min! Jeg skal passe på geoene dine.</entry>
+  <entry name="BANKER_BALANCE_ZERO">J--Jeg har ingenting igjen ... Jeg, åh, jeg antar at du kanskje vil gå din vei nå da?&lt;page&gt;J-j-ja, det er nok b-best.</entry>
+  <entry name="BANKER_GREET">Hei på deg, vennen min! Lyst til å sette inn litt penger?</entry>
+  <entry name="BANKER_REMEET">Har du vurdert å åpne konto likevel? Det er ille å miste geo.&lt;page&gt;Du vil føle deg langt tryggere ute i den store, farlige verden når du vet at den er i sikkerhet hos meg.</entry>
+  <entry name="BANKER_ACCT_OPEN">Du er en klok en. Neste gang et fryktelig lite beist får overtaket på deg, vil du være glad for at geoene dine er trygge i skall- øh ... hvelvet mitt.&lt;page&gt;La oss ta oss av bankforretningene.</entry>
+  <entry name="BANKER_SPA_GREET">Hva? Å ... du er du- du tilbake. Jeg trodde bare at da du gikk, var det siste jeg ville ... øh ... se av deg.&lt;page&gt;Det er bare ... øh ... dette med geoene dine. Du skal vite at det var en stor påkjenning for meg også. Faktisk så stor at jeg har sluttet med bankvirksomhet for godt.</entry>
+  <entry name="BANKER_ACCT_DECLINE_AGAIN">Fremdeles ikke interessert? Du nøler altfor mye. Ta modige beslutninger og hold deg til dem, det er slik du får geoene dine til å vokse.</entry>
+  <entry name="BANKER_MEET">Hei der, vennen min. Jeg skulle akkurat stenge og dra min vei, helt til du kom forbi. Jeg tilbyr banktjenester om du er interessert.&lt;page&gt;Det er ille å miste geoene sine, og langt mer sannsynlig når man bærer dem med seg.&lt;page&gt;Hvelvet mitt er mye sikrere. På alle mine år som bankier har jeg aldri mistet en eneste geo!&lt;page&gt;Kanskje du har vurdert å åpne konto?</entry>
+  <entry name="BANKER_SPA_MEET">Å ... A-ah, hei igjen, v-vennen min. For et sammentreff å treffe deg h-her.&lt;page&gt;Er det geoene dine du er ute etter? Vel, ser du, de er åååh. Det er trist, men ... De er borte. Alt er brukt opp.&lt;page&gt;Det kan koste mye å drive bank, så jeg måtte belaste kontoen din med et nokså stort servicegebyr.&lt;page&gt;Helt lovlig, selvsagt. Bare en del av hele bankavtalen ... ah ha ha ... ha.&lt;page&gt;Men ... åh .. tusen takk for besøket, og løp av sted nå, vil du ikke? Lar du meg få litt fred, er jeg snart ferdig her. Da får du hele badet for deg selv.</entry>
+  <entry name="BANKER_BALANCE_ZERO_REPEAT">...Jeg tror jeg vil h-hvile meg akkurat her en liten stund. Ja, det er nok best.</entry>
+  <entry name="BANKER_ACCT_DECLINE">Jeg forstår. Det er vanskelig å skille seg fra geo en har strevd for. Jeg er her om du ombestemmer deg.</entry>
+  <entry name="BANKER_ACCT_NOTENOUGH">Å ... vent litt. Du har dessverre ikke nok geo til å åpne en konto. Når du har samlet 100 geo, kom rett tilbake, så åpner vi kontoen din.</entry>
+  <entry name="BANKER_WITHDRAW">Takk for uttaket. Ikke bruk alt på én gang!</entry>
+  <entry name="BANKER_SPA_REPEAT">...Ingen h-harde følelser, vel?</entry>
+  <entry name="BANKER_DREAM">...Når skal jeg vende tilbake til det deilige badet?... Vannet lindrer spenningene i skallet mitt ...</entry>
+</entries>

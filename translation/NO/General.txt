@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entries>
+  <entry name="GAME_TITLE">Hollow Knight</entry>
+  <entry name="PRE_MENU_QUOTE">Å gå seg vill og finne veien igjen er en glede uten like.</entry>
+  <entry name="GAME_DISPLAY_TITLE" />
+  <entry name="SAVE_WARNING">Spillet lagrer automatisk på bestemte tidspunkter.&lt;br&gt; Ikke avslutt spillet mens dette symbolet vises.</entry>
+  <entry name="CONTROL_PROMPT">det anbefales på det sterkeste å bruke en kontroller</entry>
+  <entry name="VERSION_NUMBER">- - -</entry>
+  <entry name="PROLOGUE_EXCERPT_AUTHOR">- Fra «Klagesang for Hallownest» av læreren Monomon</entry>
+  <entry name="PROLOGUE_EXCERPT_02">Ingen kunne temme våre ville sjeler, men du tok kampen opp,</entry>
+  <entry name="PROLOGUE_EXCERPT_03">Under blekest oppsyn lærte du oss, vi ble forandret, våre lave drifter forløst,</entry>
+  <entry name="PRE_MENU_QUOTE_AUTHOR">- Cornifer</entry>
+  <entry name="PROLOGUE_EXCERPT_01">I villmarken der ute nevnes navnet ditt med ærefrykt og vemod,</entry>
+  <entry name="SNEAK_PEEK">Denne smakebiten er hentet fra en uferdig utgave av Hollow Knight og viser ikke spillets endelige ytelse.</entry>
+  <entry name="PROLOGUE_EXCERPT_04">en verden ga du kryp og beist, mer enn de hadde drømt om.</entry>
+</entries>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entries>
+  <entry name="COMPLETE_REPEAT">Du har vist at du er en ekte jeger, en mester i å drepe. Derfor vil jeg med stor glede gi deg belønningen du fortjener ...</entry>
+  <entry name="HUNTER_MEET">Lille kryp ... Du nærmer deg uten frykt. Er du en jeger som meg?&lt;page&gt;Kjenner du trangen der inne, til å forfølge, til å drepe, til å forstå?&lt;page&gt;Så ta den! Journalen min. Den vil hjelpe deg. Først kan teksten virke vanskelig å tyde, men en erfaren jeger vil forstå ordene.&lt;page&gt;Våg deg ned i dette landets dyp og fell dets beist. Vis at du er verdig til å bære Jegerens merke.</entry>
+  <entry name="HUNTER_ENTRIES_COMPLETED">Så du har møtt alle beistene i dette landet. Imponerende! Men én oppgave gjenstår, lille kryp.&lt;page&gt;Fortsett jakten på skapningene til du har tydet alle notatene mine! Først da vil jeg anerkjenne deg som min jegerfrende, og du skal få belønningen din.</entry>
+  <entry name="HUNTER_CONVO_1">Lille kryp! Du har kanskje overvunnet noen skapninger, men du har så vidt begynt.&lt;page&gt;Ikke nøl. Stig ned i denne verdens buk, og jag ned alt liv du finner!</entry>
+  <entry name="HUNTER_CONVO_3">Aha! Journalen din blir tykk og full. Bare de siste, sjeldne beistene gjenstår å spore opp.&lt;page&gt;Let i rikets avkroker. Fullfør journalen. Gjør deg fortjent til belønningen ...</entry>
+  <entry name="GOT_MARK">Du har merket mitt, og du skal regnes som en av dem i min sjeldne kaste. Jegerfrende, jeg har ikke mer å gi deg.</entry>
+  <entry name="HUNTER_CONVO_2">Ahhh ... Jeg visste at jeg hadde sett riktig. Det jegerinstinktet. Hallownests skapninger faller på din vei.&lt;page&gt;Ikke stopp nå, lille kryp. Det finnes mange flere å finne, forfølge og drepe.</entry>
+  <entry name="HUNTER_COMPLETE">Journalen din ... la meg se den!&lt;page&gt;Ja ... Ja! Jegerjournalen er fullført!&lt;page&gt;Du har vist at du er en ekte jeger, en mester i å drepe. Derfor vil jeg med stor glede gi deg belønningen du fortjener ...</entry>
+  <entry name="GOT_REVISIT">Jegerfrende. Du kommer tilbake? Du har alt bevist ditt verd for meg. Jeg venter bare litt før neste jakt begynner.&lt;page&gt;En ekte jeger har ikke noe hjem, ikke noe rike, og jeg lengter etter nytt bytte.&lt;page&gt;Du bærer merket nå, men det er bare begynnelsen. Merket vil bli en del av deg, risse seg dypt inn, og den lengselen etter å jakte ... Den vil aldri forlate deg.</entry>
+  <entry name="HUNTER_DREAM">Det er enda sterkere enn meg ... vet det det? Vil det komme tilbake for å jakte på meg ...? Jeg håper det prøver.</entry>
+</entries>

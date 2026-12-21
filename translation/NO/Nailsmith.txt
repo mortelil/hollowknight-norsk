@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<entries>
+  <entry name="NAILSMITH_MEET_1">Har du med en nagle til meg å slipe? Legg den på bakken og kom tilbake senere, om du ennå puster.</entry>
+  <entry name="NAILSMITH_DECLINE">Du er altså ikke interessert? Som du vil.</entry>
+  <entry name="ART_DREAM">....Et helt liv med ensomt slit ... dette er mye bedre ...</entry>
+  <entry name="MODELLING">Vi bygger et komplett sett av rikets riddere. Da de levde, viet jeg dem knapt en tanke, men Sheo husker hver og en godt.&lt;page&gt;Så forfriskende. Helt ulikt det grove naglearbeidet. Jeg elsker alle de intrikate detaljene.</entry>
+  <entry name="NAILSMITH_OFFER">Om du vil, kan jeg smi naglen din på ny. Det vil gjøre bladet langt mer dødelig.</entry>
+  <entry name="NAILSMITH_COMPLETE_3">Sånn. Omsmiingen er ferdig.&lt;page&gt;Jeg har gitt naglen en spiralform. En svært krevende oppgave. Den er sterkere enn noensinne.&lt;page&gt;Av sted med deg. Skjær deg vei videre.</entry>
+  <entry name="NAILSMITH_GREET">Hm? Å, du er tilbake.</entry>
+  <entry name="NAILSMITH_COMPLETE_1">Sånn. Omsmiingen er ferdig.&lt;page&gt;Jeg har slipt eggen på naglen din. Du vil merke at den er langt sterkere enn før.&lt;page&gt;Gå ut og prøv styrken dens på fiendene dine.</entry>
+  <entry name="PAINTED_REPEAT">Hvem skulle trodd at jeg i hele Hallownests mørke skulle møte en så inspirerende sjel.</entry>
+  <entry name="NAILSMITH_COMPLETE_4">Det er gjort. Omsmiingen er ferdig.&lt;page&gt;Naglen din er langt sterkere enn før. Så sterk som den noensinne kan bli.&lt;page&gt;Bare i våpenet ditt har jeg sett et slikt potensial. Endelig skuer jeg storheten i en ren nagle. &lt;page&gt;Tenk at denne stunden er kommet så snart ...&lt;page&gt;...Jeg ... jeg må ut en liten stund ...</entry>
+  <entry name="NAILSMITH_COMPLETE_2">Sånn. Omsmiingen er ferdig.&lt;page&gt;Jeg har lagt en renne i naglen. Den bør skjære langt mer effektivt. Den er sterkere enn før.&lt;page&gt;Gå ut og prøv eggen på fiendene dine.</entry>
+  <entry name="NAILSMITH_REGREET">Hm? Er du her ennå? Er det noe annet du vil?</entry>
+  <entry name="NAILSMITH_ACCEPT">Som du vil. Da setter jeg i gang.</entry>
+  <entry name="NAILSMITH_KILL_REPEAT">Ikke nøl. Jeg ber deg. Hugg meg ned! Jeg vil kjenne smaken av den utsøkte eggen.</entry>
+  <entry name="ART_MEET">Hm? Å, hei, vandrer. Så underlig at vi skulle møtes igjen i en så stor verden som denne.&lt;page&gt;Jeg må takke deg for at du ikke drepte meg da jeg ba om det. Først ble jeg irritert, men der oppe fikk jeg tid til å tenke, og snart skjønte jeg at du hadde valgt klokt.&lt;page&gt;Verden består av mer enn metall og våpen. Jeg dro ut for å utforske den og fant snart veien hit.&lt;page&gt;Sheo mestrer mange kunstarter og har lovet å lære meg det han kan. Jeg tror jeg blir ganske lykkelig her.</entry>
+  <entry name="NAILSMITH_SIGN">Ubrukt</entry>
+  <entry name="MODELLING_REPEAT">Dette er vidunderlig. Jeg ville aldri trodd klørne mine var i stand til å bygge noe så behendig.</entry>
+  <entry name="NAILSMITH_NEED_ORE1">Tar du med meg et stykke blek malm, kan jeg smi det inn i naglen din og gjøre den enda sterkere.</entry>
+  <entry name="NAILSMITH_NEED_ORE3">Tar du med meg tre stykker blek malm, kan jeg smi dem inn i naglen din og gjøre den enda sterkere.</entry>
+  <entry name="NAILSMITH_NEED_ORE2">Tar du med meg to stykker blek malm, kan jeg smi dem inn i naglen din og gjøre den enda sterkere.</entry>
+  <entry name="NAILSMITH_KILL">Med en ren nagle smidd er mitt livsverk ved veis ende. Mitt eneste gjenværende ønske er å se og kjenne naglen treffe sitt mål!&lt;page&gt;Jeg ber deg, hugg meg ned. Som mitt siste øyeblikk i livet vil jeg smake bladets utsøkte egg.&lt;page&gt;Etter all denne tiden, alt dette slitet ... har jeg ikke fortjent det?</entry>
+  <entry name="NAILSMITH_NOT_ENOUGH_GEO">Å, du har ikke nok geo? Kom tilbake når du har det.</entry>
+  <entry name="NAILSMITH_MEET_3">Er du ute etter en naglesmed? Da har du funnet en. Jeg er ikke særlig pratsom, men trenger naglen reparasjon, har du kommet til rett krabat.&lt;page&gt;Din egen nagle er i en sørgelig forfatning. Den er åpenbart ikke en av mine. Likevel kan alt foredles med nok arbeid og dyktighet, selv det knuste bladet.</entry>
+  <entry name="NAILSMITH_OFFER_ORE">Jeg ser du har litt blek malm. Et sjeldent, fint metall, det. Gi meg malmen og litt geo for arbeidet, så smir jeg naglen på ny og gjør den sterkere.</entry>
+  <entry name="PAINTED">Jeg kan dessverre ikke snakke lenge. Beveger jeg meg for mye, blir Sheos mesterverk ødelagt, og jeg vil nødig se ham lei seg.&lt;page&gt;Han kan virke ruvende, men i sannhet er han en følsom en.</entry>
+  <entry name="NAILSMITH_DREAM_CLIFF">Mitt livsverk er fullført ... Hva gjenstår ...?</entry>
+  <entry name="NAILSMITH_MEET_2">Hm?&lt;page&gt;Å. Jeg trodde du var en annen.</entry>
+  <entry name="NAILSMITH_DREAM_INTERIOR">...Å smi den fullkomne naglen...</entry>
+</entries>

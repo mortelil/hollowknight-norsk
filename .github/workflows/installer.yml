@@ -1,0 +1,52 @@
+name: Installer Windows og Linux
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    env:
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            installer/requirements.txt
+            installer/shared/requirements.txt
+      - name: Linux GUI libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libopengl0 libxcb-cursor0 libxkbcommon-x11-0
+      - run: python -m pip install --only-binary=lz4 -r installer/requirements.txt
+      - run: python -m unittest discover -s installer/shared/tests -v
+      - run: python installer/package.py --gui
+      - run: python -m unittest discover -s tests -v
+      - name: Test ferdig program og lokal modklargjøring
+        shell: python
+        run: |
+          import os, subprocess, sys, tempfile
+          from pathlib import Path
+          suffix = '.exe' if sys.platform == 'win32' else ''
+          executable = Path('installer/native/HollowKnight-Norsk/Spill-pa-norsk' + suffix).resolve()
+          with tempfile.TemporaryDirectory() as folder:
+              env = dict(os.environ, SPILL_PA_NORSK_CACHE=str(Path(folder)/'cache'))
+              subprocess.run([str(executable), '--smoke-test'], cwd=folder, env=env, check=True, timeout=90)
+              subprocess.run([str(executable), '--verify-payload'], cwd=folder, env=env, check=True, timeout=900)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hollowknight-installer-${{ matrix.os }}
+          path: dist/release/*
+          if-no-files-found: error
+          retention-days: 30

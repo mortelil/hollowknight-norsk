@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entries>
+  <entry name="CITY_OF_TEARS_1">Byens lagerrom</entry>
+  <entry name="DIRTMOUTH">Dirtmouth</entry>
+  <entry name="DEEPNEST">Den fjerne landsbyen</entry>
+  <entry name="KINGS_STATION">Kongens stasjon</entry>
+  <entry name="RESTING_GROUNDS">Hvilemarkene</entry>
+  <entry name="HIDDEN_STATION">Den skjulte stasjonen</entry>
+  <entry name="STAG_NEST">Hjortebillenes rede</entry>
+  <entry name="ROYAL_GARDENS">Dronningens hager</entry>
+  <entry name="GREENPATH">Grønnstien</entry>
+  <entry name="STATIONS">Stasjoner</entry>
+  <entry name="BONE_FOREST">Beinskogen</entry>
+  <entry name="CROSSROADS">Glemte korsveier</entry>
+  <entry name="FUNGAL_WASTES">Dronningens stasjon</entry>
+  <entry name="PALACE_GROUNDS">Palassområdet</entry>
+</entries>
