@@ -18,6 +18,10 @@ Installatøren bruker [Spill på norsk](https://github.com/mortelil/spill-pa-nor
 
 Uoffisiell fanoversettelse. Du trenger egen spillkopi. [Rettigheter](LICENSE).
 
+## Korrektur og vedlikehold
+
+[Språkguide](SPRAKGUIDE.md) · [Begrepsliste](BEGREPER.md) · [Kontroll av språkfiler](VALIDERING.md). Begrepsarbeidet bygger på den norske Silksong-modden; vi prøver å bruke felles norske begreper der betydningen er den samme.
+
 ## Skjermbilder
 
 ![Norsk hovedmeny](screenshots/main-menu.png)
